@@ -46,7 +46,7 @@ your PATH. It never uses sudo. Open a new terminal, then run `c4mp --version`.
 A pinned version:
 
 ```sh
-curl -fsSL https://github.com/tgsoon2002/c4mp-releases/releases/latest/download/install.sh | C4MP_VERSION=0.11.0 sh
+curl -fsSL https://github.com/tgsoon2002/c4mp-releases/releases/latest/download/install.sh | C4MP_VERSION=0.13.0 sh
 ```
 
 Extra arguments go to `c4mp install`, for example `... | sh -s -- --yes` (no questions) or `--no-path`.
@@ -56,9 +56,12 @@ Manual download: take the file for your system from the latest release (`c4mp-<v
 
 ```sh
 grep darwin-arm64 SHA256SUMS | shasum -a 256 -c      # use the name of your file; Linux: sha256sum -c
-chmod +x ./c4mp-0.11.0-darwin-arm64
-./c4mp-0.11.0-darwin-arm64 install
+chmod +x ./c4mp-0.13.0-darwin-arm64
+./c4mp-0.13.0-darwin-arm64 install
 ```
+
+The VS Code extension is `c4mp-vscode-<version>.vsix` (from 0.13.0). Install `c4mp` first, then run
+`code --install-extension c4mp-vscode-0.13.0.vsix`.
 
 There is also a zip (`c4mp_<version>_<stamp>.zip`) that needs Node 20 or newer. Each release carries
 `THIRD-PARTY-NOTICES.txt` and `LICENSE`.
@@ -79,7 +82,8 @@ c4mp serve                    # the live map in your browser; `c4mp serve --link
 ```
 
 `c4mp` reads TypeScript by default. For other languages add `--lang`, for example `--lang typescript,python`.
-Languages read: typescript (and JavaScript), python, rust, csharp, php, cpp, swift.
+Languages read: typescript (and JavaScript), python, rust, csharp, php, cpp, swift. Go, Java and Ruby need a language
+pack (see [Languages](https://github.com/tgsoon2002/c4mp#languages)).
 
 For AI agents:
 
@@ -111,7 +115,7 @@ Other guides: `c4mp guide c4` (the plan format), `c4mp guide board`. `c4mp --hel
 - The binaries are not signed. macOS blocks a binary downloaded with a browser. The install script, curl and Homebrew
   do not trigger this. If you downloaded in a browser, run `xattr -d com.apple.quarantine <file>`. Windows SmartScreen
   may warn about the unsigned `.exe`.
-- The Windows build is new in 0.11.0 and built on macOS; please open an issue if anything goes wrong on Windows.
+- The Windows build is built on macOS and not yet tested on a Windows machine; please open an issue if anything goes wrong on Windows.
 - Each binary is about 115 to 142 MB.
 
 ## Licence
@@ -119,6 +123,11 @@ Other guides: `c4mp guide c4` (the plan format), `c4mp guide board`. `c4mp --hel
 From 0.11.0, c4mp is open source under the Apache License 2.0 (see `LICENSE`); the plan standard is under CC BY 4.0.
 Releases up to 0.9.1 (named c4pm) were published under FSL-1.1-MIT and keep the licence they shipped with. "C4MP" and
 the C4MP logo are trademarks; see TRADEMARKS.md in the source repo. Copyright 2026 Kien Nguyen.
+
+## Help C4MP grow
+
+New languages and color themes are welcome:
+[CONTRIBUTING.md](https://github.com/tgsoon2002/c4mp/blob/main/CONTRIBUTING.md) shows how to add one.
 
 ## Feedback
 

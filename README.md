@@ -60,8 +60,9 @@ chmod +x ./c4mp-0.13.0-darwin-arm64
 ./c4mp-0.13.0-darwin-arm64 install
 ```
 
-The VS Code extension is `c4mp-vscode-<version>.vsix` (from 0.13.0). Install `c4mp` first, then run
-`code --install-extension c4mp-vscode-0.13.0.vsix`.
+The VS Code extension is on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=tgsoon2002.c4mp): search for **C4MP** in the Extensions view. Install
+`c4mp` first. Each release also carries the same extension as `c4mp-vscode-<version>.vsix`; install that file with
+`code --install-extension c4mp-vscode-<version>.vsix`.
 
 There is also a zip (`c4mp_<version>_<stamp>.zip`) that needs Node 20 or newer. Each release carries
 `THIRD-PARTY-NOTICES.txt` and `LICENSE`.

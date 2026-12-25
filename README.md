@@ -46,7 +46,7 @@ your PATH. It never uses sudo. Open a new terminal, then run `c4mp --version`.
 A pinned version:
 
 ```sh
-curl -fsSL https://github.com/tgsoon2002/c4mp-releases/releases/latest/download/install.sh | C4MP_VERSION=0.13.0 sh
+curl -fsSL https://github.com/tgsoon2002/c4mp-releases/releases/latest/download/install.sh | C4MP_VERSION=0.14.0 sh
 ```
 
 Extra arguments go to `c4mp install`, for example `... | sh -s -- --yes` (no questions) or `--no-path`.
@@ -56,8 +56,8 @@ Manual download: take the file for your system from the latest release (`c4mp-<v
 
 ```sh
 grep darwin-arm64 SHA256SUMS | shasum -a 256 -c      # use the name of your file; Linux: sha256sum -c
-chmod +x ./c4mp-0.13.0-darwin-arm64
-./c4mp-0.13.0-darwin-arm64 install
+chmod +x ./c4mp-0.14.0-darwin-arm64
+./c4mp-0.14.0-darwin-arm64 install
 ```
 
 The VS Code extension is on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=tgsoon2002.c4mp): search for **C4MP** in the Extensions view. Install
@@ -83,7 +83,7 @@ c4mp serve                    # the live map in your browser; `c4mp serve --link
 ```
 
 `c4mp` reads TypeScript by default. For other languages add `--lang`, for example `--lang typescript,python`.
-Languages read: typescript (and JavaScript), python, rust, csharp, php, cpp, swift. Go, Java and Ruby need a language
+Languages read: typescript (and JavaScript), python, rust, csharp, php, cpp, swift. Go, Java, Ruby and C need a language
 pack (see [Languages](https://github.com/tgsoon2002/c4mp#languages)).
 
 For AI agents:
